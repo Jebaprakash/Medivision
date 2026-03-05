@@ -1,0 +1,12 @@
+# MediVision AI
+node_modules/
+.env
+*.log
+server/uploads/*
+!server/uploads/.gitkeep
+dist/
+build/
+target/
+.idea/
+*.iml
+.DS_Store
